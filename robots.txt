@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kyalokioko.github.io/festus-elite-motors/sitemap.xml
